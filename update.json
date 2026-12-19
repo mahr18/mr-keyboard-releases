@@ -1,13 +1,1 @@
-{
-  "versionCode": 15,
-  "versionName": "15.0",
-  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v15.0/MR-Keyboard.apk",
-  "sha256": "2343bdcd16ff2fe091d57964e3dcbc610372105ee122fe11b0e213b9ab9c90df",
-  "mandatory": false,
-  "adsEnabled": true,
-  "inKeyboardAdEnabled": true,
-  "interstitialEnabled": true,
-  "inKeyboardAdMaxPerDay": 30,
-  "inKeyboardAdMinIntervalMinutes": 5,
-  "changelog": "- 🌅 ثيم «فجر الخليج» الأساسي الجديد + نسخته الفاتحة — ١٨ ثيماً مختاراً بعناية (داكنة/فاتحة/ملوّنة)\n- 📢 إعلان الخانة الخاملة: يظهر فقط قبل بدء الكتابة ويختفي عند أول حرف — لا يقاطع كتابتك أبداً\n- 🎙️ علوش بحالات بصرية: يسمع بموجة متحركة، يفكّر، يتكلم، وزر تراجع دائم — ولا يتكلم من تلقاء نفسه\n- 🧭 معالج تفعيل من ٣ شاشات يكتشف حالة الكيبورد تلقائياً\n- 🔤 فرانكو أذكى وتصحيح بثقة مع تراجع بنقرة واحدة\n- 🛡️ سياسة خصوصية كاملة عربي/English مرتبطة من التطبيق والموقع"
-}
+{"adsEnabled":true,"apkUrl":"https://github.com/mahr18/mr-keyboard-releases/releases/download/v15.1/MR-Keyboard.apk","changelog":"- 🎁 إصلاح إعلان المكافأة: تحميل مسبق وإعادة محاولة تلقائية، ويظهر فور جاهزيته\n- 🔍 سطر تشخيص في الإعدادات يوضح سبب عدم جاهزية الإعلان","inKeyboardAdEnabled":true,"inKeyboardAdMaxPerDay":30,"inKeyboardAdMinIntervalMinutes":5,"interstitialEnabled":true,"mandatory":false,"sha256":"4d291f20d443af736288a708375ca953fe88520bc0b1ce0a28cff0e06a66eddc","versionCode":16,"versionName":"15.1"}
