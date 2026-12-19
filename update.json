@@ -7,7 +7,7 @@
  "inKeyboardAdMinIntervalMinutes": 5,
  "interstitialEnabled": true,
  "mandatory": false,
- "sha256": "6c9fbcfa1caff1a4960da603e7c707eafffa8c722079d208d7cc3b58d8aaa46b",
+ "sha256": "74533f2e7f2695c09a0b032674a26760c7059d5356685e64f6df25f9e4f6d05b",
  "versionCode": 18,
  "versionName": "17.0"
 }
