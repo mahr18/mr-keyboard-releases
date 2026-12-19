@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MR Keyboard — قلها، وعلوش يكتبها 🎙️</title>
+<meta name="description" content="كيبورد عربي احترافي: علوش مساعدك الصوتي، ٢٤ ثيماً، ٨ لغات، حاسبة، خطوط مزخرفة، نسخ احتياطي مشفّر، وتحديثات تلقائية.">
+<style>
+:root{--navy:#101827;--cyan:#28B8F5;--violet:#795BEE;--card:#1B2338;--muted:#A7ADC2}
+*{box-sizing:border-box;margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:linear-gradient(180deg,#141C30,var(--navy));color:#fff;line-height:1.8}
+.wrap{max-width:980px;margin:auto;padding:24px 18px 60px}
+.hero{text-align:center;padding:48px 0 28px}
+.hero img{width:128px;height:128px;border-radius:30px;box-shadow:0 18px 50px rgba(40,184,245,.35)}
+h1{font-size:42px;margin:16px 0 4px}
+.slogan{font-size:24px;color:var(--cyan);font-weight:700}
+.sub{color:var(--muted);max-width:640px;margin:12px auto}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--cyan),var(--violet));color:#fff;
+text-decoration:none;font-weight:800;font-size:20px;padding:16px 38px;border-radius:18px;margin-top:18px;
+box-shadow:0 12px 34px rgba(121,91,238,.45)}
+.ver{color:var(--muted);font-size:14px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:34px 0}
+.card{background:var(--card);border:1px solid #2A3554;border-radius:20px;padding:22px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+h2{font-size:28px;margin:38px 0 14px;text-align:center}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+.theme{border-radius:16px;padding:26px 8px;text-align:center;font-weight:700}
+details{background:var(--card);border:1px solid #2A3554;border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin-top:8px}
+.changelog{background:var(--card);border:1px solid #2A3554;border-radius:20px;padding:22px;white-space:pre-line;color:var(--muted)}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:rgba(16,24,39,.94);backdrop-filter:blur(8px);border-top:1px solid #2A3554;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:center;z-index:10}
+.sticky a{background:linear-gradient(90deg,var(--cyan),var(--violet));color:#fff;text-decoration:none;font-weight:800;padding:12px 30px;border-radius:14px}
+.sticky span{color:var(--muted);font-size:14px}
+.demo{background:var(--card);border:2px dashed #2A3554;border-radius:20px;padding:44px 20px;text-align:center;color:var(--muted)}
+.sha{font-family:monospace;font-size:12px;word-break:break-all;color:var(--muted);direction:ltr;text-align:center}
+body{padding-bottom:84px}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:44px}
+.kb{background:#182036;border:2px solid var(--cyan);border-radius:22px;padding:16px;max-width:520px;margin:22px auto 0}
+.kb .row{display:flex;gap:7px;margin:7px 0;direction:ltr}
+.kb span{flex:1;background:#F0F6FF;color:#101827;border-radius:10px;text-align:center;padding:11px 0;font-weight:700}
+.kb span.c{background:var(--cyan);color:#fff}.kb span.v{background:var(--violet);color:#fff}
+</style>
+</head>
+<body><div class="wrap">
+<section class="hero">
+<img src="icon.png" alt="MR Keyboard">
+<h1>MR Keyboard</h1>
+<div class="slogan">🎙️ قلها، وعلوش يكتبها</div>
+<div style="display:inline-block;background:#1B2338;border:1px solid #28B8F5;color:#28B8F5;border-radius:999px;padding:4px 16px;margin-top:10px;font-weight:700">🆕 v14 — إعلان واضح قابل للإغلاق داخل الكيبورد + تحديثات أسرع</div>
+<p class="sub">كيبورد عربي احترافي بمساعد صوتي ذكي: قل لعلوش «اكتب رسالة بالإنجليزي…» فيكتبها لك،
+٢٤ ثيماً فخماً، كتابة بالتمرير، ٨ لغات، وحساب بنسخ احتياطي مشفّر — مجاناً بالكامل.</p>
+<a class="btn" id="dl" href="#">⬇️ تحميل MR Keyboard</a>
+<div class="ver" id="ver">جارٍ جلب أحدث إصدار…</div>
+<div class="kb" aria-hidden="true">
+<div class="row"><span class="c">ض</span><span>ص</span><span>ث</span><span>ق</span><span>ف</span><span>غ</span><span>ع</span><span>ه</span><span>خ</span><span>ح</span><span>ج</span><span class="v">⌫</span></div>
+<div class="row"><span>ش</span><span>س</span><span>ي</span><span>ب</span><span>ل</span><span>ا</span><span>ت</span><span>ن</span><span>م</span><span>ك</span><span class="c">⏎</span></div>
+<div class="row"><span>🎙️</span><span style="flex:4">مسافة</span><span>🌐</span></div>
+</div>
+</section>
+
+<h2>ليش MR Keyboard؟ ✨</h2>
+<div class="grid">
+<div class="card"><h3>🎙️ علوش يكتب عنك</h3><p>مساعد صوتي عربي: إملاء، ترجمة، تلخيص، صياغة رسمية، ردود مقترحة، تطبيع لهجة. الإملاء يُكتب مباشرة في الحقل، والأوامر تظهر معاينتها مع زر إدراج واضح — ولا يرسل عنك أبداً.</p></div>
+<div class="card"><h3>🎨 ٢٤ ثيماً + صورتك</h3><p>ثيمات Liquid Glass فخمة، استوديو تصميم كامل، أو صورتك أنت خلفية للكيبورد مع تعتيم.</p></div>
+<div class="card"><h3>🌐 ٨ لغات</h3><p>عربي بتخطيط صحيح، English، Türkçe، Français، Español، Deutsch، اردو، فارسی.</p></div>
+<div class="card"><h3>🔐 حساب ونسخ مشفّر</h3><p>ثيماتك وحافظتك وعباراتك وقاموسك وخزنة كلمات مرورك — مشفّرة بعبارة مرورك أنت.</p></div>
+<div class="card"><h3>🔄 تحديثات تلقائية</h3><p>إشعار داخل التطبيق عند صدور نسخة جديدة، وتثبيت فوق نسختك بدون حذف أو فقدان إعدادات.</p></div>
+<div class="card"><h3>🧮 أدوات داخل الكيبورد</h3><p>حاسبة، حافظة ذكية، عبارات جاهزة، خطوط مزخرفة، إيموجي، واقتراحات كلمات.</p></div>
+<div class="card"><h3>✍️ كتابة بالتمرير وذكاء</h3><p>مرّر إصبعك فوق الحروف لتُكتب الكلمة، واقتراحات تتعلّم كلماتك على جهازك فقط — أبداً في حقول كلمات المرور.</p></div>
+<div class="card"><h3>🔤 فرانكو ← عربي</h3><p>علوش يحوّل Arabizi لعربي: kifak habibi تصبح كيفك حبيبي، ويترجم عربي ↔ English أوفلاين.</p></div>
+<div class="card"><h3>🕵️ خصوصية حقيقية</h3><p>وضع تخفي، ولا تعلّم ولا اقتراحات ولا حافظة في حقول كلمات المرور أبداً. لا نسجّل ضربات مفاتيحك.</p></div>
+<div class="card"><h3>👑 بريميوم قريباً</h3><p>إزالة الإعلانات بالاشتراك قريباً — وحتى تصل، إعلان مكافأة واحد = ٢٤ ساعة بدون إعلانات.</p></div>
+</div>
+
+<h2>شاهده يعمل 🎬</h2>
+<div class="demo">🎬 فيديو/صورة متحركة تجريبية قريباً — علوش والتمرير والثيمات في ثوانٍ</div>
+
+<h2>معرض الثيمات 🎨</h2>
+<div class="themes">
+<div class="theme" style="background:#F2F2F7;color:#111">آيفون</div>
+<div class="theme" style="background:linear-gradient(135deg,#28B8F5,#795BEE)">زجاج سائل</div>
+<div class="theme" style="background:#101827;border:1px solid #28B8F5">ليلي</div>
+<div class="theme" style="background:linear-gradient(135deg,#FF7EB6,#FFB86B);color:#111">غروب</div>
+<div class="theme" style="background:linear-gradient(135deg,#0F766E,#22C55E)">زمردي</div>
+<div class="theme" style="background:linear-gradient(135deg,#7C3AED,#DB2777)">بنفسجي</div>
+<div class="theme" style="background:#1F2937">فحمي</div>
+<div class="theme" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">ناري</div>
+</div>
+<p style="text-align:center;color:var(--muted);margin-top:10px">١٠ ثيمات مجانية + ١٤ تُفتح مرة واحدة وتبقى لك للأبد</p>
+
+<h2>الجديد في آخر إصدار 🆕</h2>
+<div class="changelog" id="changelog">جارٍ التحميل…</div>
+
+<h2>أسئلة شائعة ❓</h2>
+<details><summary>هل الكيبورد مجاني فعلاً؟</summary><p>نعم بالكامل. ربحنا من إعلانات موسومة بوضوح: شريط صغير قابل للإغلاق ٢٤ ساعة أعلى الكيبورد (بعيد عن المفاتيح) وإعلانات داخل التطبيق — أو إعلان مكافأة واحد ليوم كامل بدون إعلانات.</p></details>
+<details><summary>هل تسجّلون ما أكتبه؟</summary><p>أبداً. الكتابة والحافظة والقاموس على جهازك فقط. علوش يعمل أوفلاين افتراضياً، والميكروفون فقط أثناء فتح لوحته وبضغطك.</p></details>
+<details><summary>كيف أفعّل الكيبورد؟</summary><p>ثبّت التطبيق، افتحه، واضغط «تفعيل» ثم «اختيار ككيبورد حالي» — خطوتان فقط.</p></details>
+<details><summary>كيف تصلني التحديثات؟</summary><p>إشعار داخل التطبيق يريك الجديد، وتضغط «حدّث الآن» فيثبّت فوق نسختك مع بقاء كل إعداداتك.</p></details>
+<details><summary>هل نسختي الاحتياطية آمنة؟</summary><p>مشفّرة AES-256 بعبارة مرورك. بدونها لا أحد — حتى نحن — يقدر يقرأها. احفظ عبارتك بمكان آمن.</p></details>
+
+<h2>الخصوصية 🛡️</h2>
+<div class="card"><p>لا نسجّل ضربات المفاتيح ولا نرسلها. كلمات المرور لا تُحفظ كنص أبداً — الخزنة مشفّرة بمفتاح جهازك.
+الإعلانات من Google AdMob ولا نطلب منك النقر عليها. النص يغادر جهازك فقط إذا فعّلت مفتاح API الخاص بك وضغطت زر الذكاء بنفسك.</p></div>
+
+<div class="card"><h3 style="text-align:center">🛡️ تحقق بنفسك</h3>
+<p style="text-align:center">بصمة SHA-256 لملف التحميل الرسمي — طابقها قبل التثبيت. التحديثات داخل التطبيق تتحقق من البصمة تلقائياً، ولا نطلب كلمة مرورك أبداً.</p>
+<p class="sha" id="sha">جارٍ جلب البصمة…</p></div>
+
+<footer>MR Keyboard © 2026 — صُنع بحب للعربية ❤️<br>قلها، وعلوش يكتبها 🎙️</footer>
+</div>
+<div class="sticky"><span id="stickyver">MR Keyboard — مجاني</span><a id="dl2" href="#">⬇️ تحميل الآن</a></div>
+<script>
+// Website + in-app updater share ONE version source: update.json
+fetch('update.json').then(r=>r.json()).then(u=>{
+  document.getElementById('dl').href=u.apkUrl;
+  document.getElementById('dl2').href=u.apkUrl;
+  document.getElementById('stickyver').textContent='MR Keyboard '+u.versionName+' — مجاني';
+  document.getElementById('sha').textContent='SHA-256: '+u.sha256;
+  document.getElementById('ver').textContent='أحدث إصدار: '+u.versionName+' • أندرويد ٧+ • مجاني';
+  document.getElementById('changelog').textContent=u.changelog;
+}).catch(()=>{
+  document.getElementById('ver').textContent='الإصدار 14.0';
+  document.getElementById('changelog').textContent='شريط إعلان موسوم وقابل للإغلاق ٢٤ ساعة داخل الكيبورد (لا يغطي المفاتيح أبداً)، تحديثات تلقائية عبر GitHub Pages، وزر ميكروفون علوش صار يوقف الاستماع بضغطة ثانية.';
+});
+</script>
+</body></html>
