@@ -1,8 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "14.0",
-  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v14.0/MR-Keyboard.apk",
-  "sha256": "089d4283db4d7df75235c671c05da321650779c0576a906675a612743f8f03c0",
+  "versionCode": 15,
+  "versionName": "15.0",
+  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v15.0/MR-Keyboard.apk",
+  "sha256": "2343bdcd16ff2fe091d57964e3dcbc610372105ee122fe11b0e213b9ab9c90df",
   "mandatory": false,
-  "changelog": "- 📢 شريط إعلان واضح وموسوم داخل الكيبورد أعلى الأدوات — بعيد عن المفاتيح، وزر ✕ يُخفيه ٢٤ ساعة\n- 👑 إعلان مكافأة واحد = يوم كامل بدون إعلانات (وثيمات تُفتح للأبد)\n- 🔄 تحديثات تلقائية أسرع عبر GitHub Pages مع رابط احتياطي\n- 🎙️ علوش: اضغط الميكروفون مرة ثانية لإيقاف الاستماع فوراً\n- 🎨 إعلانات موسومة داخل معرض الثيمات وبانر التطبيق يختفي عند عدم التوفر بدل فراغ"
+  "adsEnabled": true,
+  "inKeyboardAdEnabled": true,
+  "interstitialEnabled": true,
+  "inKeyboardAdMaxPerDay": 30,
+  "inKeyboardAdMinIntervalMinutes": 5,
+  "changelog": "- 🌅 ثيم «فجر الخليج» الأساسي الجديد + نسخته الفاتحة — ١٨ ثيماً مختاراً بعناية (داكنة/فاتحة/ملوّنة)\n- 📢 إعلان الخانة الخاملة: يظهر فقط قبل بدء الكتابة ويختفي عند أول حرف — لا يقاطع كتابتك أبداً\n- 🎙️ علوش بحالات بصرية: يسمع بموجة متحركة، يفكّر، يتكلم، وزر تراجع دائم — ولا يتكلم من تلقاء نفسه\n- 🧭 معالج تفعيل من ٣ شاشات يكتشف حالة الكيبورد تلقائياً\n- 🔤 فرانكو أذكى وتصحيح بثقة مع تراجع بنقرة واحدة\n- 🛡️ سياسة خصوصية كاملة عربي/English مرتبطة من التطبيق والموقع"
 }
