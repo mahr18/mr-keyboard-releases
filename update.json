@@ -1,13 +1,13 @@
 {
- "adsEnabled": true,
- "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v17.1/MR-Keyboard.apk",
- "changelog": "- إصلاح تراكب اللوحات والإيموجي فوق المفاتيح\n- حذف مطوّل سريع متسارع مثل تمام\n- فقاعة الحرف فوق المفتاح مباشرة\n- علوش أذكى: فهم مرادفات ولهجات وسياق\n- ترجمة أسرع وأدق مع كاش وقاموس دون اتصال\n- 39 أيقونة مصممة، 7 خطوط عربية جديدة، 56 زخرفة حية\n- شعار جديد بهوامش آمنة بدون قص\n- تطبيق وثيمات بمعاينات واقعية، وسرعة وسلاسة أعلى",
- "inKeyboardAdEnabled": true,
- "inKeyboardAdMaxPerDay": 30,
- "inKeyboardAdMinIntervalMinutes": 5,
- "interstitialEnabled": true,
- "mandatory": false,
- "sha256": "dddb27533aedf9ea13ef7e28456f480f037d8fe25bb94fa5d6bd4c3701276c18",
- "versionCode": 19,
- "versionName": "17.1"
+  "adsEnabled": true,
+  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v18.0/MR-Keyboard.apk",
+  "changelog": "• عدّاد مستخدمين مجهول اختياري + عدد التحميلات داخل التطبيق\n• إشعار تحديث يصلك تلقائياً بدون فتح التطبيق\n• إعلان صغير ذكي في لوحتي علوش والحافظة\n• ثيمان جديدان: ليل الرياض ورمل الصحراء\n• دليل تثبيت Play Protect على الموقع",
+  "inKeyboardAdEnabled": true,
+  "inKeyboardAdMaxPerDay": 30,
+  "inKeyboardAdMinIntervalMinutes": 5,
+  "interstitialEnabled": true,
+  "mandatory": false,
+  "sha256": "47057e9b3b36db09752c571511971949366b0ffa75bc84e4f8572268ae76dd15",
+  "versionCode": 20,
+  "versionName": "18.0"
 }
