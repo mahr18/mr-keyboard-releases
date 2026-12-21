@@ -1,13 +1,13 @@
 {
-  "adsEnabled": true,
-  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v18.2/MR-Keyboard.apk",
-  "changelog": "• تحسينات بسيطة وإصلاحات\n• مختبَر على محاكي أندرويد: تثبيت وتفعيل ✅",
-  "inKeyboardAdEnabled": true,
-  "inKeyboardAdMaxPerDay": 30,
-  "inKeyboardAdMinIntervalMinutes": 5,
-  "interstitialEnabled": true,
-  "mandatory": false,
-  "sha256": "3f3b2ac7910e9e05f785be12e501d98b260991d29505cecda5413428322598f5",
-  "versionCode": 22,
-  "versionName": "18.2"
+ "adsEnabled": true,
+ "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v18.3/MR-Keyboard.apk",
+ "changelog": "حذف سريع بالضغط المطوّل، شريط علوي مختصر بأيقونات كبيرة، خلفية صورة من الاستوديو بتعتيم وضبابية مدروسة، إصلاح حذف الحاسبة، هوية أبيض/أسود",
+ "inKeyboardAdEnabled": true,
+ "inKeyboardAdMaxPerDay": 30,
+ "inKeyboardAdMinIntervalMinutes": 5,
+ "interstitialEnabled": true,
+ "mandatory": false,
+ "sha256": "289fe909c32bcab1c17f492a9acccb6ac6909a8032ba26088aa520dca73cfb0e",
+ "versionCode": 23,
+ "versionName": "18.3"
 }
