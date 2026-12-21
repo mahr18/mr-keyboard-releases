@@ -1,115 +1,113 @@
 <!DOCTYPE html>
+<!-- 18.3 black/white identity. -->
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MR Keyboard — كيبورد عربي احترافي | ترجمة فورية وزخرفة حية وعلوش</title>
-<meta name="description" content="لوحة مفاتيح عربية احترافية للأندرويد: ترجمة فورية داخل الكيبورد، زخرفة حية، خطوط عربية، ثيمات زجاجية، ملصقات، إيموجي كامل، وعلوش.">
-<link rel="icon" href="icon.png?v=18.2">
+<meta name="description" content="لوحة مفاتيح عربية احترافية للأندرويد: ترجمة فورية داخل الكيبورد، زخرفة حية، خطوط عربية، كيبورد أبيض أو أسود، ملصقات، إيموجي كامل، وعلوش.">
+<link rel="icon" href="favicon.png?v=18.3" sizes="64x64"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=18.3">
 <style>
-:root{--bg:#0d1420;--bg2:#111b2c;--card:rgba(27,38,57,.72);--stroke:rgba(160,200,255,.22);--text:#f2f7ff;--muted:#9db4cc;--teal:#2dd4bf;--gold:#e8c27a;--blue:#38bdf8}
+:root{--bg:#F7F3EC;--card:#fff;--stroke:#E7E0D2;--text:#14181B;--muted:#5F6B66;--teal:#0F5961;--ink:#101214}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,#164e63 0,transparent 60%),radial-gradient(900px 500px at 0 20%,#3b0764 0,transparent 55%),linear-gradient(180deg,var(--bg2),var(--bg));color:var(--text);line-height:1.7;overflow-x:hidden}
+body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
 a{color:var(--teal);text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 20px}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(13,20,32,.72);border-bottom:1px solid var(--stroke)}
-.nav{display:flex;align-items:center;gap:14px;padding:10px 0}.nav img{width:auto;height:46px;border-radius:10px}.nav b{font-size:19px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--stroke);z-index:50}
+.nav{display:flex;align-items:center;gap:12px;padding:10px 0}.nav img{width:42px;height:42px;border-radius:10px}.nav b{font-size:18px}
 .nav .links{margin-inline-start:auto;display:flex;gap:18px;font-size:15px}.nav .links a{color:var(--muted)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--teal),var(--blue));color:#04202b;font-weight:800;padding:14px 30px;border-radius:999px;font-size:17px;box-shadow:0 10px 30px rgba(45,212,191,.35);transition:transform .18s}
-.btn:hover{transform:translateY(-2px) scale(1.02)}
-.hero{text-align:center;padding:64px 0 30px}
-.hero img.logo{width:auto;height:190px;border-radius:28px;box-shadow:0 24px 60px rgba(56,189,248,.35);animation:float 5s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:22px 0 10px}
-.grad{background:linear-gradient(90deg,var(--teal),var(--blue),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:19px;max-width:680px;margin:0 auto 26px}
-.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
-.badges span{border:1px solid var(--stroke);background:var(--card);padding:6px 14px;border-radius:999px;font-size:14px;color:var(--muted)}
-section{padding:52px 0}h2{font-size:32px;text-align:center;margin-bottom:8px}
-.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 32px}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero img.logo{animation:none}}
-.phone{max-width:430px;margin:auto;background:linear-gradient(160deg,rgba(56,189,248,.28),rgba(168,85,247,.22)),#0b1220;border:1px solid var(--stroke);border-radius:38px;padding:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.demo-out{min-height:56px;background:rgba(255,255,255,.08);border:1px solid var(--stroke);border-radius:16px;padding:10px 14px;font-size:19px;margin-bottom:8px;word-break:break-word}
-.demo-tr{min-height:44px;color:var(--teal);font-size:17px;padding:4px 8px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:13px 28px;border-radius:12px;font-size:16px;box-shadow:0 6px 22px rgba(16,18,20,.25)}
+.hero{text-align:center;padding:56px 0 28px}.hero img.logo{width:148px;height:148px;border-radius:34px;box-shadow:0 18px 44px rgba(16,18,20,.35)}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.3;margin:20px 0 10px}
+.hero p{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto 24px}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.badges span{border:1px solid var(--stroke);background:var(--card);padding:5px 13px;border-radius:999px;font-size:14px;color:var(--muted)}
+section{padding:44px 0}h2{font-size:28px;text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 28px}
+.phone{max-width:430px;margin:auto;background:var(--card);border:1px solid var(--stroke);border-radius:28px;padding:16px}
+.demo-out{min-height:52px;background:var(--bg);border:1px solid var(--stroke);border-radius:12px;padding:10px 14px;font-size:18px;margin-bottom:8px;word-break:break-word}
+.demo-tr{min-height:40px;color:var(--teal);font-size:16px;padding:4px 8px}
 .demo-tools{display:flex;gap:8px;margin:8px 0}
-.demo-tools button{flex:1;background:rgba(255,255,255,.09);color:var(--text);border:1px solid var(--stroke);border-radius:12px;padding:10px 4px;font-size:15px;cursor:pointer;font-family:inherit}
-.demo-tools button.on{background:linear-gradient(135deg,var(--teal),var(--blue));color:#04202b;font-weight:800}
+.demo-tools button{flex:1;background:var(--bg);color:var(--text);border:1px solid var(--stroke);border-radius:10px;padding:10px 4px;font-size:15px;cursor:pointer;font-family:inherit}
+.demo-tools button.on{background:var(--teal);color:#fff;font-weight:700}
 .kb{direction:ltr}.kb .row{display:flex;gap:5px;margin-bottom:5px}
-.kb button{flex:1;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:11px;padding:13px 0;font-size:19px;cursor:pointer;font-family:inherit;transition:transform .08s,background .15s;min-width:0}
-.kb button:active{transform:scale(.9);background:rgba(45,212,191,.55)}
-.kb button.func{background:rgba(255,255,255,.06);font-size:15px}.kb button.wide{flex:4.2}.kb button.med{flex:1.6}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--stroke);border-radius:24px;padding:24px;backdrop-filter:blur(12px);transition:transform .2s}
-.card:hover{transform:translateY(-4px)}.card .ic{font-size:34px;margin-bottom:10px}.card h3{font-size:20px;margin-bottom:6px}.card p{color:var(--muted);font-size:15.5px}
-.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.theme{border-radius:20px;padding:16px;border:1px solid var(--stroke);min-height:120px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700}
+.kb button{flex:1;background:#fff;border:1px solid var(--stroke);color:var(--text);border-radius:8px;padding:12px 0;font-size:18px;cursor:pointer;font-family:inherit;min-width:0}
+.kb button:active{background:#E3EFEE}.kb button.func{background:var(--bg);font-size:14px}.kb button.wide{flex:4.2}.kb button.med{flex:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:20px}
+.card h3{font-size:18px;margin-bottom:6px}.card p{color:var(--muted);font-size:15px}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.theme{border-radius:14px;padding:16px;border:1px solid var(--stroke);min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700}
 .theme small{font-weight:400;opacity:.85}
-details{background:var(--card);border:1px solid var(--stroke);border-radius:18px;padding:16px 20px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:700;font-size:17px}details p{color:var(--muted);margin-top:8px}
-.chlog{background:var(--card);border:1px solid var(--stroke);border-radius:24px;padding:26px;max-width:760px;margin:auto}
-.chlog li{margin:6px 22px;color:var(--muted)}
-.cta{text-align:center;padding:70px 0}
-footer{border-top:1px solid var(--stroke);padding:30px 0;color:var(--muted);text-align:center;font-size:15px}
-@media(max-width:640px){.nav .links{display:none}.kb button{font-size:16px;padding:11px 0}}
+details{background:var(--card);border:1px solid var(--stroke);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin-top:6px}
+.chlog{background:var(--card);border:1px solid var(--stroke);border-radius:16px;padding:22px;max-width:720px;margin:auto}
+.chlog li{margin:6px 20px;color:var(--muted)}
+.cta{text-align:center;padding:56px 0}footer{border-top:1px solid var(--stroke);padding:26px 0;color:var(--muted);text-align:center;font-size:14px}
+@media(max-width:640px){.nav .links{display:none}.kb button{font-size:15px;padding:10px 0}}
 </style></head><body>
-<header><div class="wrap nav"><img src="icon.png?v=18.2" alt="MR Keyboard"><b>MR Keyboard</b>
+<header><div class="wrap nav"><img src="icon.png?v=18.3" alt="MR Keyboard"><b>MR Keyboard</b>
 <nav class="links"><a href="#demo">جرّب</a><a href="#features">المزايا</a><a href="#themes">الأشكال</a><a href="#alloush">علوش</a><a href="#faq">الأسئلة</a><a href="privacy.html">الخصوصية</a></nav></div></header>
 <div class="wrap">
-<div class="hero"><img class="logo" src="icon.png?v=18.2" alt="شعار MR Keyboard بالتاج">
-<h1>اكتب بالعربي أسرع…<br><span class="grad">وزخرف وترجم دون ما تطلع من الكيبورد</span></h1>
-<p>لوحة مفاتيح عربية احترافية: ترجمة فورية لـ٦٠ لغة، زخرفة حية أثناء الكتابة، خطوط رقعة وأميري، ثيمات زجاج سائل، ملصقات، إيموجي كامل — وعلوش يكتب عنك بصوتك.</p>
-<a class="btn" href="https://github.com/mahr18/mr-keyboard-releases/releases/latest/download/MR-Keyboard.apk">تحميل مجاني للأندرويد ⬇</a>
-<div class="badges"><span>الإصدار 18.2</span><span>أندرويد 7+</span><span>تحديث تلقائي داخل التطبيق</span><span>بدون حساب</span></div></div>
+<div class="hero"><img class="logo" src="icon.png?v=18.3" alt="شعار MR Keyboard">
+<h1>كيبورد عربي سريع وواضح</h1>
+<p>لوحة مفاتيح عربية احترافية: ترجمة فورية لـ٦٠ لغة، زخرفة حية أثناء الكتابة، خطوط رقعة وأميري، كيبورد أبيض أو أسود فقط، ملصقات، إيموجي كامل — وعلوش يكتب عنك بصوتك.</p>
+<a class="btn" href="https://github.com/mahr18/mr-keyboard-releases/releases/latest/download/MR-Keyboard.apk">تحميل مجاني للأندرويد</a>
+<p style="font-size:14px;margin-top:10px">التحميل الحالي 18.3 — ويصلك إشعار تحديث داخل التطبيق عند صدور نسخة جديدة.</p>
+<div class="badges"><span>الإصدار 18.3</span><span>أندرويد 7+</span><span>تحديث تلقائي داخل التطبيق</span><span>بدون حساب</span></div></div>
 
-<section id="demo" class="reveal"><h2>جرّب الكيبورد هنا 👇</h2>
+<section id="demo"><h2>جرّب الكيبورد هنا</h2>
 <p class="sub">نفس ترتيب الحروف الحقيقي: ض على اليسار ود والحذف على اليمين. فعّل الزخرفة الحية أو الترجمة واكتب.</p>
 <div class="phone"><div class="demo-out" id="out">اكتب هنا…</div><div class="demo-tr" id="tr"></div>
 <div class="demo-tools"><button id="tDecor" type="button">ع زخرفة حية</button><button id="tTr" type="button">🌍 ترجمة EN</button><button id="tClear" type="button">مسح</button></div>
 <div class="kb" id="kb" dir="ltr"></div></div></section>
 
-<section id="features" class="reveal"><h2>كل شي داخل الكيبورد</h2>
-<p class="sub">مو خانة وحدة — تطبيق كامل: أشكال، ملصقات، خلفيات AI، وإعدادات.</p>
+<section id="features"><h2>كل شي داخل الكيبورد</h2>
+<p class="sub">مو خانة وحدة — تطبيق كامل: ترجمة، زخرفة، ملصقات، حافظة، وإعدادات.</p>
 <div class="grid">
-<div class="card"><div class="ic">🌍</div><h3>ترجمة فورية</h3><p>خانة فوق الكيبورد: اكتب، الترجمة تطلع بنفس اللحظة لـ٦٠ لغة، وعلامة ✓ تدخلها بأي محادثة.</p></div>
-<div class="card"><div class="ic">ع</div><h3>زخرفة حية</h3><p>اختر شكلاً وكل حرف تكتبه يتزخرف تلقائياً بمكانه — بدون نسخ ولصق.</p></div>
-<div class="card"><div class="ic">✍️</div><h3>خطوط عربية</h3><p>رقعة، أميري، شهرزاد، ريم كوفي، القاهرة، تجوّل — خط مفاتيحك على ذوقك.</p></div>
-<div class="card"><div class="ic">🧩</div><h3>ملصقات</h3><p>٢٤ ملصقاً عربياً جاهزاً يُدرج مباشرة في واتساب وتلغرام.</p></div>
-<div class="card"><div class="ic">😀</div><h3>إيموجي كامل</h3><p>١٨٩٨ إيموجي بكل الفئات مع بحث وأخيرة — ما في إيموجي مخبّى.</p></div>
-<div class="card"><div class="ic">🖼️</div><h3>خلفيات AI وصورتك</h3><p>خلفيات جاهزة أو صورتك أنت، مع ضبابية زجاج سائل وتعتيم يضبط وضوح المفاتيح.</p></div>
-<div class="card"><div class="ic">📋</div><h3>حافظة بدون حساب</h3><p>سجل ومثبّتة وعبارات جاهزة تعمل فوراً — الحساب اختياري للنسخ الاحتياطي المشفّر فقط.</p></div>
-<div class="card"><div class="ic">⚡</div><h3>فرانكو وتصحيح</h3><p>«2ahwa» تصير «قهوة»، وتصحيح همزات ذكي مع زر تراجع.</p></div>
+<div class="card"><h3>ترجمة فورية</h3><p>خانة فوق الكيبورد: اكتب، الترجمة تطلع بنفس اللحظة لـ٦٠ لغة، وعلامة ✓ تدخلها بأي محادثة.</p></div>
+<div class="card"><h3>زخرفة حية</h3><p>اختر شكلاً وكل حرف تكتبه يتزخرف تلقائياً بمكانه — بدون نسخ ولصق.</p></div>
+<div class="card"><h3>خطوط عربية</h3><p>رقعة، أميري، شهرزاد، ريم كوفي، القاهرة، تجوّل — خط مفاتيحك على ذوقك.</p></div>
+<div class="card"><h3>ملصقات</h3><p>٢٤ ملصقاً عربياً جاهزاً يُدرج مباشرة في واتساب وتلغرام.</p></div>
+<div class="card"><h3>إيموجي كامل</h3><p>١٨٩٨ إيموجي بكل الفئات مع بحث وأخيرة — ما في إيموجي مخبّى.</p></div>
+<div class="card"><h3>حافظة بدون حساب</h3><p>سجل ومثبّتة وعبارات جاهزة تعمل فوراً — الحساب اختياري للنسخ الاحتياطي المشفّر فقط.</p></div>
+<div class="card"><h3>حاسبة داخل الكيبورد</h3><p>احسب وأدرج النتيجة مباشرة في محادثتك، مع حذف سريع بالضغط المطوّل.</p></div>
+<div class="card"><h3>فرانكو وتصحيح</h3><p>«2ahwa» تصير «قهوة»، وتصحيح همزات ذكي مع زر تراجع.</p></div>
 </div></section>
 
-<section id="themes" class="reveal"><h2>الأشكال والثيمات</h2>
-<p class="sub">١٨ ثيماً + خلفيات AI + صورتك. مفاتيح زجاجية شفافة فوق الصورة.</p>
+<section id="themes"><h2>الأبيض أو الأسود</h2>
+<p class="sub">هوية واحدة نظيفة: اختر الأبيض أو الأسود، نفس الحروف والتباعد والاختصارات.</p>
 <div class="themes">
-<div class="theme" style="background:linear-gradient(160deg,#0d1420,#1b2639);color:#2dd4bf">فجر الخليج<small>الثيم الأساسي</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#052e16,#16a34a);color:#dcfce7">نيون أخضر<small>خلفية AI</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#1a1207,#b45309);color:#fde68a">أسود ذهبي<small>فخامة</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#fdf2f8,#f9a8d4);color:#831843">وردي لطيف<small>خلفية AI</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#0c4a6e,#38bdf8);color:#e0f2fe">زجاج أزرق<small>سائل</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#2e1065,#7c3aed);color:#ede9fe">مجرة بنفسجية<small>خلفية AI</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#022c22,#059669);color:#d1fae5">زمردي إسلامي<small>زخرفة هندسية</small></div>
-<div class="theme" style="background:linear-gradient(160deg,#f8fafc,#cbd5e1);color:#0f172a">كلاسيكي فاتح<small>نظيف</small></div>
+<div class="theme" style="background:#FFFFFF;color:#111211">أبيض<small>فاتح وواضح</small></div>
+<div class="theme" style="background:#080909;color:#FFFFFF">أسود<small>داكن ومريح</small></div>
 </div></section>
 
-<section id="alloush" class="reveal"><h2>علوش 🎙️ قلها، وعلوش يكتبها</h2>
+<section id="alloush"><h2>علوش: قلها، وعلوش يكتبها</h2>
 <p class="sub">مساعد صوتي داخل الكيبورد: إملاء مباشر، أوامر «زخرف»، «ترجم»، «اختصر»، «أعد صياغة» — يعرض عليك قبل الإدراج ولا يرسل عنك أبداً. الميكروفون بضغطك فقط.</p></section>
 
-<section class="reveal"><h2>جديد الإصدار 18.2</h2><div class="chlog"><ul>
-<li>تحسينات بسيطة وإصلاحات</li>
-<li>شعار MR النهائي الجديد في الموقع والتطبيق</li>
-<!-- v18 -->
-<li>مختبَر على محاكي أندرويد: تثبيت وتفعيل كلوحة مفاتيح ✅</li>
-<li>بوابة تحقق آلية خضراء على محاكي أندرويد ✅</li></ul></div></section>
+<section><h2>جديد الإصدار 18.3</h2><div class="chlog"><ul>
+<li>حذف سريع: اضغط مطوّلاً على ⌫ ويستمر الحذف ويتسارع، ثم يحذف كلمات كاملة</li>
+<li>إصلاح زر الحذف في الحاسبة</li>
+<li>الموقع والتطبيق بهوية واحدة: أبيض أو أسود وشعار MR النهائي</li>
+<li>مراجعة كل الأدوات: ترجمة، حافظة، ملصقات، إيموجي، زخرفة، خطوط، علوش</li></ul></div></section>
 
-<section id="install-guide" class="reveal"><h2>دليل التثبيت و Play Protect</h2><p class="sub">إذا ظهر تحذير Play Protect عند التثبيت، اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال». هذا طبيعي للتطبيقات المثبّتة من خارج متجر Play. بعد التثبيت فعّل MR Keyboard من إعدادات لوحات المفاتيح واخترها لوحة افتراضية.</p></section><section id="faq" class="reveal"><h2>أسئلة شائعة</h2>
+<section id="install"><h2>التثبيت خطوة بخطوة — وتحذير Play Protect</h2>
+<p class="sub">لأن التحميل مباشر من موقعنا خارج متجر Play، قد يعرض أندرويد تحذيراً. هذا طبيعي لأي تطبيق خارج المتجر وليس فيروساً. التطبيق موقّع بنفس المفتاح دائماً وتحديثاته تثبّت فوق القديم.</p>
+<div class="chlog"><ol>
+<li>اضغط «تحميل مجاني» واسمح بالتثبيت من المتصفح إذا طُلب (مرة واحدة).</li>
+<li>إذا ظهر «تم حظر التطبيق» أو «قد يكون ضاراً»: اضغط <b>مزيد من التفاصيل (More details)</b>.</li>
+<li>ثم اضغط <b>التثبيت على أي حال (Install anyway)</b>.</li>
+<li>إذا طلب Play Protect الفحص: اختر «فحص» أو «التثبيت دون فحص» حسب جهازك.</li>
+<li>افتح التطبيق واتبع معالج التفعيل ٣ خطوات.</li></ol>
+<p>حمّل فقط من هذه الصفحة الرسمية، ولا تثبّت نسخاً من مواقع أخرى.</p></div></section>
+
+<section id="faq"><h2>أسئلة شائعة</h2>
 <details><summary>كيف أفعّل الكيبورد؟</summary><p>حمّل التطبيق وثبّته، افتحه واتبع معالج التفعيل ٣ خطوات: تفعيل، اختيار افتراضي، تجربة كتابة.</p></details>
-<details><summary>هل التحديثات توصلني بدون حذف؟</summary><p>نعم، إشعار تحديث داخل التطبيق يثبّت الجديد فوق القديم مع بقاء إعداداتك وثيماتك وحافظتك.</p></details>
+<details><summary>هل التحديثات توصلني بدون حذف؟</summary><p>نعم، إشعار تحديث داخل التطبيق يثبّت الجديد فوق القديم مع بقاء إعداداتك وحافظتك.</p></details>
 <details><summary>هل ما أكتبه يُرسل لأي مكان؟</summary><p>لا. الكتابة والاقتراحات والحافظة على جهازك. الاستثناء المعلن: نص لوحة الترجمة يُرسل لخدمة الترجمة عند استخدامها، وهي معطّلة في حقول كلمات المرور.</p></details>
 <details><summary>الكيبورد يختفي ويرجع الافتراضي؟</summary><p>غالباً مدير بطارية Xiaomi/Redmi. من التطبيق: الرئيسية ← استثناء من توفير البطارية ← بلا قيود.</p></details>
 <details><summary>أندرويد يحذّر عند التثبيت؟</summary><p>لأن التحميل مباشر خارج المتجر. اسمح بالتثبيت من المتصفح مرة واحدة.</p></details></section>
 
-<div class="cta reveal"><h2>جاهز تجرّبه؟</h2><p class="sub">مجاني، ويتحدث بنفسه.</p>
-<a class="btn" href="https://github.com/mahr18/mr-keyboard-releases/releases/latest/download/MR-Keyboard.apk">تحميل MR Keyboard ⬇</a></div>
+<div class="ad-slot" aria-hidden="true"></div>
+<div class="cta"><h2>جاهز تجرّبه؟</h2><p class="sub">مجاني، ويتحدث بنفسه.</p>
+<a class="btn" href="https://github.com/mahr18/mr-keyboard-releases/releases/latest/download/MR-Keyboard.apk">تحميل MR Keyboard</a></div>
 </div>
 <footer><div class="wrap">MR Keyboard © 2026 — <a href="privacy.html">سياسة الخصوصية</a> · <a href="https://github.com/mahr18/mr-keyboard-releases/releases">كل الإصدارات</a></div></footer>
 <script>
@@ -136,6 +134,6 @@ kb.appendChild(last);
 document.getElementById('tDecor').onclick=function(){decor=!decor;this.classList.toggle('on',decor);refresh()};
 document.getElementById('tTr').onclick=function(){trans=!trans;this.classList.toggle('on',trans);refresh()};
 document.getElementById('tClear').onclick=function(){text='';refresh()};
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-</script><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1499e4c23db64394ab64faee4b59afd9"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+</script>
+<!-- AdSense-ready: after custom domain + AdSense approval, paste official ad code in .ad-slot divs. Do NOT use fake/test publisher IDs. -->
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1499e4c23db64394ab64faee4b59afd9"}'></script><!-- End Cloudflare Web Analytics --></body></html>
