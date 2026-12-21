@@ -1,13 +1,26 @@
 {
   "adsEnabled": true,
-  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v18.1/MR-Keyboard.apk",
-  "changelog": "• إعادة تصميم مسطّحة (flat) للواجهة\n• تحسينات بسيطة",
+  "apkUrl": "https://github.com/mahr18/mr-keyboard-releases/releases/download/v18.2/MR-Keyboard.apk",
+  "changelog": "• تحسينات بسيطة وإصلاحات\n• مختبَر على محاكي أندرويد: تثبيت وتفعيل ✅",
   "inKeyboardAdEnabled": true,
   "inKeyboardAdMaxPerDay": 30,
   "inKeyboardAdMinIntervalMinutes": 5,
   "interstitialEnabled": true,
   "mandatory": false,
-  "sha256": "91babfcc48e4c9449d0edb9b2b0f14465f9c572d30fda3ffaaa21d41f0d0bff4",
-  "versionCode": 21,
-  "versionName": "18.1"
+  "sha256": "3f3b2ac7910e9e05f785be12e501d98b260991d29505cecda5413428322598f5",
+  "versionCode": 22,
+  "versionName": "18.2"
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
